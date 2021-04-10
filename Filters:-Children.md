@@ -26,10 +26,10 @@ Parent filter:
 
 Received `Hello`
 Sent to child -> 
-    - Altered `Hello` to `Hi`
+  - Altered `Hello` to `Hi`
 Sent `Hi` to next child ->
-    - Altered `Hi` to `hi`
+  - Altered `Hi` to `hi`
 Sent back to parent
-    - Replace `Hello` with `hi`
+  - Replace `Hello` with `hi`
 
 Final message: `hi how is it going?`
