@@ -27,8 +27,10 @@ Parent filter:
 Received `Hello`
 Sent to child -> 
   - Altered `Hello` to `Hi`
+
 Sent `Hi` to next child ->
   - Altered `Hi` to `hi`
+
 Sent back to parent
   - Replace `Hello` with `hi`
 
